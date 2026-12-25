@@ -1,0 +1,1702 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#FCFBF8">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <title>關西歲末年初漫步｜大阪・神戶・姬路・海之京都 5 天 4 夜旅遊手冊</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --washi-outer: #EAE5DC;
+            --washi-bg: #FCFBF8;
+            --washi-tint: #F4EFE6;
+            --washi-warm: #F9F6F0;
+            --ink-dark: #2C2C2C;
+            --ink-muted: #6E685F;
+            --vermilion: #C83E37;
+            --matcha: #5A725E;
+            --indigo: #2B4C65;
+            --border-soft: #E0D8CA;
+            --safe-top: env(safe-area-inset-top, 0px);
+            --safe-bottom: env(safe-area-inset-bottom, 0px);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            background-color: var(--washi-outer);
+        }
+
+        body {
+            font-family: 'Noto Sans TC', 'PingFang TC', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: var(--washi-outer);
+            color: var(--ink-dark);
+            line-height: 1.7;
+            font-size: 15px;
+            overflow-x: hidden;
+            padding-top: var(--safe-top);
+            padding-bottom: calc(82px + var(--safe-bottom));
+        }
+
+        h1, h2, h3, .serif {
+            font-family: 'Noto Serif TC', 'PingFang TC', serif;
+        }
+
+        /* 行動版主容器：適配 iPhone 15-17 Pro (393px-430px) 並兼顧大螢幕置中 */
+        .app-shell {
+            width: 100%;
+            max-width: 480px;
+            min-height: 100dvh;
+            margin: 0 auto;
+            background-color: var(--washi-bg);
+            box-shadow: 0 0 32px rgba(44, 44, 44, 0.08);
+            border-left: 1px solid var(--border-soft);
+            border-right: 1px solid var(--border-soft);
+            position: relative;
+        }
+
+        /* 頂部懸浮狀態列（動態島安全區下方） */
+        .sticky-header {
+            position: sticky;
+            top: 0;
+            z-index: 40;
+            background-color: rgba(252, 251, 248, 0.94);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border-soft);
+            padding: 10px 16px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+        }
+
+        .header-brand {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            min-width: 0;
+        }
+
+        .header-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background-color: var(--vermilion);
+            flex-shrink: 0;
+        }
+
+        .header-title {
+            font-family: 'Noto Serif TC', serif;
+            font-size: 14px;
+            font-weight: 700;
+            color: var(--ink-dark);
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .mode-toggle-btn {
+            background-color: var(--washi-tint);
+            border: 1px solid var(--border-soft);
+            color: var(--indigo);
+            font-size: 12.5px;
+            font-weight: 700;
+            padding: 6px 11px;
+            border-radius: 999px;
+            cursor: pointer;
+            flex-shrink: 0;
+            font-family: inherit;
+            transition: all 0.2s ease;
+        }
+
+        .mode-toggle-btn.active {
+            background-color: var(--indigo);
+            color: #FFFFFF;
+            border-color: var(--indigo);
+        }
+
+        /* 章節區塊控制 */
+        .section-panel {
+            display: none;
+            padding: 18px 16px 28px 16px;
+            animation: fadeIn 0.24s ease;
+        }
+
+        .section-panel.active {
+            display: block;
+        }
+
+        /* 全部展開模式 */
+        .app-shell.expand-all .section-panel {
+            display: block;
+            border-bottom: 6px solid var(--washi-outer);
+        }
+
+        .app-shell.expand-all .section-panel:last-of-type {
+            border-bottom: none;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(4px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* 封面與總覽設計 */
+        .cover-hero {
+            border-bottom: 2px solid var(--ink-dark);
+            padding-bottom: 16px;
+            margin-bottom: 18px;
+        }
+
+        .cover-top-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 12px;
+        }
+
+        .cover-sub {
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            color: var(--vermilion);
+            margin-bottom: 6px;
+        }
+
+        .cover-title {
+            font-size: 22px;
+            font-weight: 900;
+            color: var(--ink-dark);
+            letter-spacing: 0.5px;
+            line-height: 1.35;
+        }
+
+        .cover-date {
+            margin-top: 8px;
+            display: inline-block;
+            background-color: var(--washi-tint);
+            color: var(--indigo);
+            font-size: 13.5px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            letter-spacing: 0.4px;
+        }
+
+        .hanko-stamp {
+            border: 2px solid var(--vermilion);
+            color: var(--vermilion);
+            font-family: 'Noto Serif TC', serif;
+            font-weight: 900;
+            font-size: 12px;
+            line-height: 1.25;
+            padding: 5px 7px;
+            border-radius: 5px;
+            letter-spacing: 1px;
+            flex-shrink: 0;
+            background-color: rgba(200, 62, 55, 0.03);
+        }
+
+        .cover-poem-prose {
+            margin-top: 14px;
+            padding: 10px 12px;
+            background-color: var(--washi-warm);
+            border-left: 3px solid var(--matcha);
+            border-radius: 0 8px 8px 0;
+            font-family: 'Noto Serif TC', serif;
+            font-size: 13.5px;
+            color: var(--ink-muted);
+            line-height: 1.75;
+        }
+
+        .section-title {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--indigo);
+            margin: 20px 0 10px 0;
+            padding-left: 10px;
+            border-left: 3.5px solid var(--vermilion);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .section-title-hint {
+            font-family: 'Noto Sans TC', sans-serif;
+            font-size: 12px;
+            font-weight: 500;
+            color: var(--ink-muted);
+        }
+
+        /* 手機直立卡片：航班與住宿 */
+        .flight-stack {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .flight-card {
+            background-color: #FFFFFF;
+            border: 1px solid var(--border-soft);
+            border-radius: 10px;
+            padding: 12px 14px;
+            box-shadow: 0 2px 6px rgba(44, 44, 44, 0.03);
+        }
+
+        .flight-card-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 6px;
+            gap: 8px;
+        }
+
+        .pill {
+            font-size: 11.5px;
+            font-weight: 700;
+            padding: 2px 8px;
+            border-radius: 5px;
+            color: #FFFFFF;
+            background-color: var(--vermilion);
+            letter-spacing: 0.5px;
+        }
+
+        .pill.matcha {
+            background-color: var(--matcha);
+        }
+
+        .flight-meta {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-variant-numeric: tabular-nums;
+        }
+
+        .info-date {
+            font-size: 13.5px;
+            font-weight: 700;
+            color: var(--ink-dark);
+        }
+
+        .info-time {
+            font-size: 13px;
+            font-weight: 700;
+            color: var(--vermilion);
+            background-color: var(--washi-tint);
+            border-radius: 5px;
+            padding: 2px 8px;
+        }
+
+        .info-time.matcha {
+            color: var(--matcha);
+        }
+
+        .info-desc {
+            font-size: 14.5px;
+            color: var(--ink-dark);
+            font-weight: 500;
+        }
+
+        /* 5 天行程總覽可點擊卡片 */
+        .overview-list {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .overview-card {
+            background-color: #FFFFFF;
+            border: 1px solid var(--border-soft);
+            border-radius: 10px;
+            padding: 13px 14px;
+            cursor: pointer;
+            transition: transform 0.15s ease, border-color 0.15s ease;
+            box-shadow: 0 2px 6px rgba(44, 44, 44, 0.03);
+            position: relative;
+        }
+
+        .overview-card:active {
+            transform: scale(0.985);
+            border-color: var(--vermilion);
+            background-color: var(--washi-warm);
+        }
+
+        .overview-card-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 5px;
+        }
+
+        .col-day {
+            font-family: 'Noto Serif TC', serif;
+            font-size: 14.5px;
+            font-weight: 900;
+            color: var(--vermilion);
+        }
+
+        .jump-chip {
+            font-size: 11.5px;
+            font-weight: 700;
+            color: var(--indigo);
+            background-color: var(--washi-tint);
+            padding: 2px 8px;
+            border-radius: 999px;
+        }
+
+        .overview-route {
+            font-size: 14px;
+            color: var(--ink-dark);
+            line-height: 1.6;
+        }
+
+        /* 交通票券手機卡片 */
+        .ticket-list {
+            display: flex;
+            flex-direction: column;
+            gap: 9px;
+        }
+
+        .ticket-card {
+            background-color: #FFFFFF;
+            border: 1px solid var(--border-soft);
+            border-radius: 10px;
+            padding: 12px 14px;
+        }
+
+        .ticket-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 8px;
+            margin-bottom: 4px;
+        }
+
+        .ticket-name {
+            font-size: 14.5px;
+            font-weight: 700;
+            color: var(--ink-dark);
+        }
+
+        .ticket-date-tag {
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--matcha);
+            background-color: var(--washi-tint);
+            padding: 2px 8px;
+            border-radius: 5px;
+            white-space: nowrap;
+        }
+
+        .ticket-note {
+            font-size: 13.5px;
+            color: var(--ink-muted);
+        }
+
+        /* 圓點圖例 */
+        .legend-box {
+            margin-top: 16px;
+            background-color: var(--washi-tint);
+            border: 1px solid var(--border-soft);
+            border-radius: 10px;
+            padding: 11px 13px;
+            font-size: 13px;
+            color: var(--ink-muted);
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .dot-solid {
+            display: inline-block;
+            width: 9px;
+            height: 9px;
+            border-radius: 50%;
+            background-color: var(--vermilion);
+            flex-shrink: 0;
+        }
+
+        .dot-hollow {
+            display: inline-block;
+            width: 9px;
+            height: 9px;
+            border-radius: 50%;
+            border: 2px solid var(--matcha);
+            background-color: #FFFFFF;
+            flex-shrink: 0;
+        }
+
+        /* 每日內頁頁首 */
+        .day-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            border-bottom: 1.5px solid var(--ink-dark);
+            padding-bottom: 12px;
+            margin-bottom: 14px;
+            gap: 12px;
+        }
+
+        .day-badge {
+            display: inline-block;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            color: var(--vermilion);
+            margin-bottom: 4px;
+        }
+
+        .day-title {
+            font-size: 20px;
+            font-weight: 900;
+            color: var(--ink-dark);
+            letter-spacing: 0.4px;
+            line-height: 1.35;
+        }
+
+        .day-poem-quote {
+            margin-top: 8px;
+            font-family: 'Noto Serif TC', serif;
+            font-size: 13.5px;
+            color: var(--indigo);
+            line-height: 1.65;
+        }
+
+        .day-svg {
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+
+        /* 手機版時間軸 */
+        .timeline-card {
+            background-color: #FFFFFF;
+            border: 1px solid var(--border-soft);
+            border-radius: 12px;
+            padding: 8px 14px;
+            margin-bottom: 16px;
+            box-shadow: 0 2px 8px rgba(44, 44, 44, 0.03);
+        }
+
+        .timeline {
+            list-style: none;
+        }
+
+        .tl-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            padding: 10px 0;
+            border-bottom: 1px dashed var(--border-soft);
+        }
+
+        .tl-item:last-child {
+            border-bottom: none;
+        }
+
+        .tl-dot {
+            padding-top: 6px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .tl-body {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .tl-time {
+            display: inline-block;
+            font-size: 13px;
+            font-weight: 700;
+            color: var(--ink-muted);
+            font-variant-numeric: tabular-nums;
+            margin-bottom: 2px;
+        }
+
+        .tl-time.highlight {
+            color: var(--vermilion);
+            background-color: var(--washi-tint);
+            padding: 1px 7px;
+            border-radius: 4px;
+            margin-bottom: 4px;
+        }
+
+        .tl-text {
+            display: block;
+            font-size: 14.5px;
+            color: var(--ink-dark);
+            line-height: 1.6;
+        }
+
+        /* 單欄明信片照片畫廊 */
+        .photo-strip {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            margin-bottom: 16px;
+        }
+
+        .photo-frame {
+            background-color: #FFFFFF;
+            border: 1px solid var(--border-soft);
+            border-radius: 10px;
+            padding: 8px 8px 10px 8px;
+            box-shadow: 0 3px 10px rgba(44, 44, 44, 0.05);
+        }
+
+        .photo-frame img {
+            width: 100%;
+            aspect-ratio: 4 / 3;
+            height: auto;
+            object-fit: cover;
+            object-position: center 35%;
+            border-radius: 6px;
+            display: block;
+            background-color: var(--washi-tint);
+        }
+
+        .photo-caption {
+            margin-top: 8px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 8px;
+            font-size: 12.5px;
+            color: var(--ink-muted);
+            padding: 0 4px;
+        }
+
+        .photo-caption strong {
+            font-family: 'Noto Serif TC', serif;
+            color: var(--ink-dark);
+            font-weight: 700;
+            font-size: 13.5px;
+        }
+
+        /* 旅伴筆記・味覺與散步備忘（手機單欄卡片） */
+        .companion-memo-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+
+        .memo-card {
+            background-color: #FFFFFF;
+            border: 1px solid var(--border-soft);
+            border-radius: 10px;
+            padding: 13px 15px;
+        }
+
+        .memo-label {
+            font-family: 'Noto Serif TC', serif;
+            font-size: 14.5px;
+            font-weight: 700;
+            color: var(--indigo);
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 7px;
+        }
+
+        .memo-label::before {
+            content: "◆";
+            font-size: 10px;
+            color: var(--vermilion);
+        }
+
+        .memo-content {
+            font-size: 14px;
+            color: var(--ink-muted);
+            line-height: 1.68;
+        }
+
+        .memo-content strong {
+            color: var(--ink-dark);
+            font-weight: 700;
+        }
+
+        .food-list {
+            list-style: none;
+        }
+
+        .food-list li {
+            position: relative;
+            padding-left: 14px;
+            margin-bottom: 6px;
+        }
+
+        .food-list li:last-child {
+            margin-bottom: 0;
+        }
+
+        .food-list li::before {
+            content: "・";
+            position: absolute;
+            left: 0;
+            color: var(--vermilion);
+            font-weight: 900;
+        }
+
+        .klook-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            margin-top: 10px;
+            padding: 11px 14px;
+            background-color: var(--vermilion);
+            color: #FFFFFF;
+            font-size: 14px;
+            font-weight: 700;
+            text-decoration: none;
+            border-radius: 8px;
+            min-height: 44px;
+        }
+
+        .klook-btn:active {
+            background-color: #A9322C;
+        }
+
+        /* 和風小故事卡片 */
+        .story-box {
+            background-color: var(--washi-tint);
+            border-left: 4px solid var(--matcha);
+            border-radius: 0 10px 10px 0;
+            padding: 14px 15px;
+        }
+
+        .story-title {
+            font-family: 'Noto Serif TC', serif;
+            font-size: 15px;
+            font-weight: 700;
+            color: var(--matcha);
+            margin-bottom: 8px;
+        }
+
+        .story-text {
+            font-size: 14px;
+            color: var(--ink-dark);
+            line-height: 1.72;
+        }
+
+        .story-text p + p {
+            margin-top: 8px;
+        }
+
+        /* 旅途小提醒四張單欄卡片 */
+        .tips-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+
+        .tip-card {
+            background-color: #FFFFFF;
+            border: 1px solid var(--border-soft);
+            border-top: 3.5px solid var(--vermilion);
+            border-radius: 10px;
+            padding: 14px 15px;
+        }
+
+        .tip-card.indigo {
+            border-top-color: var(--indigo);
+        }
+
+        .tip-card.matcha {
+            border-top-color: var(--matcha);
+        }
+
+        .tip-card h3 {
+            font-size: 15.5px;
+            font-weight: 700;
+            color: var(--ink-dark);
+            margin-bottom: 8px;
+        }
+
+        .tip-card ul {
+            padding-left: 18px;
+            font-size: 14px;
+            color: var(--ink-muted);
+            line-height: 1.68;
+        }
+
+        .tip-card li {
+            margin-bottom: 7px;
+        }
+
+        .tip-card li:last-child {
+            margin-bottom: 0;
+        }
+
+        .tip-card strong {
+            color: var(--ink-dark);
+        }
+
+        /* 手機大觸控檢查清單（支援 localStorage 自動記憶） */
+        .checklist-box {
+            background-color: var(--washi-tint);
+            border: 1px solid var(--border-soft);
+            border-radius: 12px;
+            padding: 14px;
+        }
+
+        .checklist-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            margin-bottom: 10px;
+        }
+
+        .checklist-title {
+            font-family: 'Noto Serif TC', serif;
+            font-weight: 700;
+            color: var(--indigo);
+            font-size: 15px;
+        }
+
+        .reset-btn {
+            background-color: #FFFFFF;
+            border: 1px solid var(--border-soft);
+            color: var(--ink-muted);
+            font-size: 12px;
+            padding: 4px 9px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-family: inherit;
+        }
+
+        .checklist-progress {
+            font-size: 12.5px;
+            color: var(--matcha);
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .checklist-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .check-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            min-height: 46px;
+            padding: 10px 12px;
+            background-color: #FFFFFF;
+            border: 1px solid var(--border-soft);
+            border-radius: 8px;
+            cursor: pointer;
+            color: var(--ink-dark);
+            font-size: 14.5px;
+            user-select: none;
+            transition: background-color 0.15s ease;
+        }
+
+        .check-item.checked {
+            background-color: var(--washi-warm);
+            color: var(--ink-muted);
+            text-decoration: line-through;
+        }
+
+        .check-item input[type="checkbox"] {
+            appearance: none;
+            -webkit-appearance: none;
+            width: 20px;
+            height: 20px;
+            border: 2px solid var(--indigo);
+            border-radius: 5px;
+            background-color: #FFFFFF;
+            display: inline-grid;
+            place-content: center;
+            flex-shrink: 0;
+            cursor: pointer;
+        }
+
+        .check-item input[type="checkbox"]:checked {
+            background-color: var(--vermilion);
+            border-color: var(--vermilion);
+        }
+
+        .check-item input[type="checkbox"]:checked::before {
+            content: "✓";
+            color: #FFFFFF;
+            font-size: 13px;
+            font-weight: 900;
+            line-height: 1;
+        }
+
+        /* 頁尾快速切換上下章按鈕 */
+        .day-nav-footer {
+            margin-top: 18px;
+            padding-top: 14px;
+            border-top: 1px solid var(--border-soft);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .nav-step-btn {
+            flex: 1;
+            min-height: 44px;
+            background-color: #FFFFFF;
+            border: 1px solid var(--border-soft);
+            border-radius: 8px;
+            color: var(--indigo);
+            font-size: 13.5px;
+            font-weight: 700;
+            padding: 8px 12px;
+            cursor: pointer;
+            font-family: inherit;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 4px;
+        }
+
+        .nav-step-btn.next {
+            background-color: var(--washi-tint);
+            color: var(--vermilion);
+            border-color: #D9CBB8;
+        }
+
+        .nav-step-btn:disabled {
+            opacity: 0.35;
+            pointer-events: none;
+        }
+
+        /* 底部拇指友善導覽列（適配 iPhone Home Indicator 安全區） */
+        .bottom-tab-bar {
+            position: fixed;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100%;
+            max-width: 480px;
+            z-index: 50;
+            background-color: rgba(252, 251, 248, 0.96);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-top: 1px solid var(--border-soft);
+            padding: 6px 6px calc(6px + var(--safe-bottom)) 6px;
+            display: grid;
+            grid-template-columns: repeat(7, 1fr);
+            gap: 3px;
+            box-shadow: 0 -4px 16px rgba(44, 44, 44, 0.06);
+        }
+
+        .tab-btn {
+            border: none;
+            background: transparent;
+            border-radius: 8px;
+            padding: 6px 2px;
+            min-height: 48px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 2px;
+            cursor: pointer;
+            color: var(--ink-muted);
+            font-family: inherit;
+            transition: all 0.15s ease;
+        }
+
+        .tab-btn .tab-main {
+            font-family: 'Noto Serif TC', serif;
+            font-size: 13px;
+            font-weight: 900;
+            line-height: 1.1;
+        }
+
+        .tab-btn .tab-sub {
+            font-size: 10px;
+            font-weight: 500;
+            line-height: 1.1;
+            font-variant-numeric: tabular-nums;
+        }
+
+        .tab-btn.active {
+            background-color: var(--vermilion);
+            color: #FFFFFF;
+            box-shadow: 0 2px 6px rgba(200, 62, 55, 0.25);
+        }
+    </style>
+</head>
+<body>
+
+<div class="app-shell" id="appShell">
+    <!-- 頂部懸浮導覽列 -->
+    <header class="sticky-header">
+        <div class="header-brand">
+            <span class="header-dot"></span>
+            <span class="header-title" id="headerSectionTitle">關西歲末年初漫步｜行程總覽</span>
+        </div>
+        <button type="button" class="mode-toggle-btn" id="expandToggleBtn" onclick="toggleExpandAll()">全部展開</button>
+    </header>
+
+    <!-- ==================== 分頁 0：封面與行程總覽 ==================== -->
+    <section class="section-panel active" id="panel-0" data-title="關西歲末年初漫步｜行程總覽">
+        <div class="cover-hero">
+            <div class="cover-top-row">
+                <div>
+                    <div class="cover-sub">KANSAI NEW YEAR TRAVEL JOURNAL</div>
+                    <h1 class="cover-title">關西歲末年初漫步｜大阪・神戶・姬路・海之京都 5 天 4 夜</h1>
+                    <div class="cover-date">2026/12/31（四）– 2027/01/04（一）</div>
+                </div>
+                <div class="hanko-stamp">關西<br>冬旅</div>
+            </div>
+            <div class="cover-poem-prose">
+                在歲末的最後一日抵達關西，聽一百零八下除夜鐘聲洗去舊歲塵埃；迎著元旦冬陽走過白鷺古城與神戶港灣，再乘海上列車追尋天橋立冬雪。
+            </div>
+        </div>
+
+        <div class="section-title">航班與住宿資訊</div>
+        <div class="flight-stack">
+            <div class="flight-card">
+                <div class="flight-card-head">
+                    <span class="pill">去程航班</span>
+                    <div class="flight-meta">
+                        <span class="info-date">2026/12/31（四）</span>
+                        <span class="info-time">06:00</span>
+                    </div>
+                </div>
+                <div class="info-desc">搭乘捷星航空 GK50 抵達關西國際機場</div>
+            </div>
+
+            <div class="flight-card">
+                <div class="flight-card-head">
+                    <span class="pill">回程航班</span>
+                    <div class="flight-meta">
+                        <span class="info-date">2027/01/04（一）</span>
+                        <span class="info-time">14:50</span>
+                    </div>
+                </div>
+                <div class="info-desc">搭乘捷星航空 GK55 自關西機場起飛返台</div>
+            </div>
+
+            <div class="flight-card">
+                <div class="flight-card-head">
+                    <span class="pill matcha">住宿據點</span>
+                    <div class="flight-meta">
+                        <span class="info-date">12/31 – 01/04</span>
+                        <span class="info-time matcha">連住 4 晚</span>
+                    </div>
+                </div>
+                <div class="info-desc">新大阪 Four Points Flex by Sheraton</div>
+            </div>
+        </div>
+
+        <div class="section-title">
+            <span>5 天行程總覽</span>
+            <span class="section-title-hint">點擊卡片查看當日細節</span>
+        </div>
+        <div class="overview-list">
+            <div class="overview-card" onclick="switchTab(1)">
+                <div class="overview-card-top">
+                    <span class="col-day">DAY 1｜12/31（四）</span>
+                    <span class="jump-chip">查看詳情 →</span>
+                </div>
+                <div class="overview-route">搭乘捷星 GK50 抵達關西機場 → 木津市場 → 難波八阪神社 → 大阪城公園 → 心齋橋跨年採買 → 住吉大社屋台 → 四天王寺除夜之鐘</div>
+            </div>
+
+            <div class="overview-card" onclick="switchTab(2)">
+                <div class="overview-card-top">
+                    <span class="col-day">DAY 2｜01/01（五・元旦）</span>
+                    <span class="jump-chip">查看詳情 →</span>
+                </div>
+                <div class="overview-route">新大阪出發 → 舞子公園・明石海峽大橋海上步道 → 姬路站午餐 → 國寶姬路城 → 神戶港塔・美利堅公園 → Harborland・MOSAIC 晚餐</div>
+            </div>
+
+            <div class="overview-card" onclick="switchTab(3)">
+                <div class="overview-card-top">
+                    <span class="col-day">DAY 3｜01/02（六）</span>
+                    <span class="jump-chip">查看詳情 →</span>
+                </div>
+                <div class="overview-route">Klook 玩轉京都北部一日遊（日本橋集合）→ 京都丹後鐵道海上列車 → 天橋立（冬季追雪）→ 伊根舟屋・伊根灣遊船餵海鷗 → 返回大阪</div>
+            </div>
+
+            <div class="overview-card" onclick="switchTab(4)">
+                <div class="overview-card-top">
+                    <span class="col-day">DAY 4｜01/03（日）</span>
+                    <span class="jump-chip">查看詳情 →</span>
+                </div>
+                <div class="overview-route">天王寺動物園 → 新世界串炸 → 通天閣 &amp; Tower Slider → 道頓堀 → WONDER CRUISE 遊船（18:00）→ Donki 摩天輪（使用大阪周遊卡 1 日券）</div>
+            </div>
+
+            <div class="overview-card" onclick="switchTab(5)">
+                <div class="overview-card-top">
+                    <span class="col-day">DAY 5｜01/04（一）</span>
+                    <span class="jump-chip">查看詳情 →</span>
+                </div>
+                <div class="overview-route">整理行李退房 → HARUKA 前往關西機場 → 機場午餐與免稅店採買 → 搭乘捷星 GK55 返台</div>
+            </div>
+        </div>
+
+        <div class="section-title">交通票券與行程預訂整理</div>
+        <div class="ticket-list">
+            <div class="ticket-card">
+                <div class="ticket-top">
+                    <span class="ticket-name">HARUKA 關空特急（去程）</span>
+                    <span class="ticket-date-tag">12/31 使用</span>
+                </div>
+                <div class="ticket-note">NT$362（關西機場 → 新大阪）</div>
+            </div>
+
+            <div class="ticket-card">
+                <div class="ticket-top">
+                    <span class="ticket-name">Klook 玩轉京都北部一日遊</span>
+                    <span class="ticket-date-tag">01/02 使用</span>
+                </div>
+                <div class="ticket-note">NT$1620（含丹後鐵道/天橋立纜車/伊根遊船）</div>
+            </div>
+
+            <div class="ticket-card">
+                <div class="ticket-top">
+                    <span class="ticket-name">大阪周遊卡 1 日券</span>
+                    <span class="ticket-date-tag">01/03 使用</span>
+                </div>
+                <div class="ticket-note">約 ¥3,500（含地鐵與多項景點門票）</div>
+            </div>
+
+            <div class="ticket-card">
+                <div class="ticket-top">
+                    <span class="ticket-name">HARUKA 關空特急（回程）</span>
+                    <span class="ticket-date-tag">01/04 使用</span>
+                </div>
+                <div class="ticket-note">NT$362（新大阪 → 關西機場）</div>
+            </div>
+        </div>
+
+        <div class="legend-box">
+            <span style="display: flex; align-items: center; gap: 8px;"><span class="dot-solid"></span><span><strong>實心朱紅圓點</strong>＝重點景點與核心體驗</span></span>
+            <span style="display: flex; align-items: center; gap: 8px;"><span class="dot-hollow"></span><span><strong>空心圓點</strong>＝交通移動、餐飲與彈性漫步</span></span>
+        </div>
+
+        <div class="day-nav-footer">
+            <button type="button" class="nav-step-btn" disabled>已是首頁</button>
+            <button type="button" class="nav-step-btn next" onclick="switchTab(1)">前往 DAY 1（12/31）→</button>
+        </div>
+    </section>
+
+    <!-- ==================== 分頁 1：DAY 1 ==================== -->
+    <section class="section-panel" id="panel-1" data-title="DAY 1｜12/31 大阪跨年除夜">
+        <div class="day-header">
+            <div>
+                <div class="day-badge">DAY 01｜2026.12.31（THU）</div>
+                <h2 class="day-title">大阪・歲末除夜跨年</h2>
+                <div class="day-poem-quote">「早班機迎來大阪晨光，在古城石垣與神社鐘聲裡告別二〇二六。」</div>
+            </div>
+            <svg class="day-svg" width="46" height="46" viewBox="0 0 64 64" fill="none">
+                <path d="M10 18 Q32 23 54 18" stroke="#C83E37" stroke-width="3.5" stroke-linecap="round"/>
+                <path d="M14 25 H50" stroke="#C83E37" stroke-width="2.5" stroke-linecap="round"/>
+                <path d="M21 19 V52" stroke="#C83E37" stroke-width="3" stroke-linecap="round"/>
+                <path d="M43 19 V52" stroke="#C83E37" stroke-width="3" stroke-linecap="round"/>
+                <path d="M32 19 V25" stroke="#C83E37" stroke-width="2.5"/>
+            </svg>
+        </div>
+
+        <div class="timeline-card">
+            <ul class="timeline">
+                <li class="tl-item"><span class="tl-dot"><span class="dot-hollow"></span></span><div class="tl-body"><span class="tl-time">06:00</span><span class="tl-text">搭乘捷星航空 GK50 抵達關西機場、入境出關</span></div></li>
+                <li class="tl-item"><span class="tl-dot"><span class="dot-hollow"></span></span><div class="tl-body"><span class="tl-time">07:30 – 09:00</span><span class="tl-text">搭乘 HARUKA 關空特急前往新大阪、飯店寄放行李</span></div></li>
+                <li class="tl-item"><span class="tl-dot"><span class="dot-solid"></span></span><div class="tl-body"><span class="tl-time highlight">09:00 – 10:00</span><span class="tl-text"><strong>木津市場</strong>｜海鮮朝食與歲末年貨市集漫步</span></div></li>
+                <li class="tl-item"><span class="tl-dot"><span class="dot-solid"></span></span><div class="tl-body"><span class="tl-time highlight">10:00 – 10:30</span><span class="tl-text"><strong>難波八阪神社</strong>｜巨型獅子殿參拜祈求新年勝運</span></div></li>
+                <li class="tl-item"><span class="tl-dot"><span class="dot-solid"></span></span><div class="tl-body"><span class="tl-time highlight">11:00 – 12:30</span><span class="tl-text"><strong>大阪城公園</strong>｜護城河畔與巨石垣散步（天守閣 12/31 休館，逛外圍公園）</span></div></li>
+                <li class="tl-item"><span class="tl-dot"><span class="dot-hollow"></span></span><div class="tl-body"><span class="tl-time">12:30 – 15:00</span><span class="tl-text">大阪城周邊午餐、返回新大阪準備入住</span></div></li>
+                <li class="tl-item"><span class="tl-dot"><span class="dot-hollow"></span></span><div class="tl-body"><span class="tl-time">15:00 – 17:00</span><span class="tl-text">飯店 Check-in 辦理入住、小睡補眠儲備跨年體力</span></div></li>
+                <li class="tl-item"><span class="tl-dot"><span class="dot-solid"></span></span><div class="tl-body"><span class="tl-time highlight">17:30 – 20:30</span><span class="tl-text"><strong>心齋橋商圈</strong>｜跨年晚餐（年越蕎麥麵）、藥妝、Donki 與伴手禮採買</span></div></li>
+                <li class="tl-item"><span class="tl-dot"><span class="dot-solid"></span></span><div class="tl-body"><span class="tl-time highlight">21:00 – 22:00</span><span class="tl-text"><strong>住吉大社</strong>｜感受跨年前夕神社屋台與燈火氣氛（22:00 準時離開）</span></div></li>
+                <li class="tl-item"><span class="tl-dot"><span class="dot-solid"></span></span><div class="tl-body"><span class="tl-time highlight">23:30 起</span><span class="tl-text"><strong>四天王寺</strong>｜除夜之鐘（23:00 發放限量 108 名整理券，23:30 起聽鐘迎接新年）</span></div></li>
+            </ul>
+        </div>
+
+        <div class="photo-strip">
+            <figure class="photo-frame">
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Namba_Yasaka-Jinja.png?width=640" alt="難波八阪神社巨型獅子殿近拍" style="object-position: center 45%;" loading="lazy" onerror="this.onerror=null;this.src='https://placehold.co/640x480/F4EFE6/C83E37?text=%E9%9B%A3%E6%B3%A2%E5%85%AB%E9%98%AA%E7%A5%9E%E7%A4%BE%E3%83%BB%E7%8D%85%E5%AD%90%E6%AE%BF';">
+                <figcaption class="photo-caption">
+                    <strong>難波八阪神社・獅子殿</strong>
+                    <span>祈求勝運與驅除厄運</span>
+                </figcaption>
+            </figure>
+            <figure class="photo-frame">
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Osaka_Castle_03bs3200.jpg?width=640" alt="大阪城公園與護城河" style="object-position: center 35%;" loading="lazy" onerror="this.onerror=null;this.src='https://placehold.co/640x480/F4EFE6/2B4C65?text=%E5%A4%A7%E9%98%AA%E5%9F%8E%E5%85%AC%E5%9C%92';">
+                <figcaption class="photo-caption">
+                    <strong>大阪城公園・巨石垣</strong>
+                    <span>冬日護城河畔悠閒漫步</span>
+                </figcaption>
+            </figure>
+        </div>
+
+        <div class="companion-memo-grid">
+            <div class="memo-card">
+                <div class="memo-label">特色必吃與必買清單</div>
+                <div class="memo-content">
+                    <ul class="food-list">
+                        <li><strong>木津市場：</strong>丸よし現切海鮮丼、三宅商店關東煮、市場現削季節草莓與蜜柑。</li>
+                        <li><strong>跨年夜限定：</strong>年越蕎麥麵（寓意長壽與切斷舊年厄運）、住吉大社屋台章魚燒與甘酒。</li>
+                        <li><strong>心齋橋採買：</strong>PABLO 起司塔、Rikuro 老爺爺起司蛋糕、藥妝與 Donki 零食。</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="memo-card">
+                <div class="memo-label">跨年動線與交通小叮嚀</div>
+                <div class="memo-content">下午務必在飯店小睡 1.5 小時；<strong>22:00 準時離開住吉大社</strong>（搭南海本線至新今宮轉 JR 至天王寺），深夜氣溫驟降請備妥暖暖包。</div>
+            </div>
+        </div>
+
+        <div class="story-box">
+            <div class="story-title">和風小故事｜獅子殿驅厄與除夜一百零八鐘</div>
+            <div class="story-text">
+                <p><strong>難波八阪神社獅子殿：</strong>高 12 公尺的巨型獅子張開金色大口，象徵將參拜者的苦難與厄運一口吞盡，同時招來學業、事業與比賽的勝運，是大阪極具震撼力的能量景點。</p>
+                <p><strong>四天王寺除夜之鐘：</strong>由聖德太子於西元 593 年創建的日本最古老官寺。每年除夕夜 23:30 起敲響 108 下鐘聲，寓意在歲末逐一斷除人間「一百零八種煩惱」，以清淨身心迎接嶄新的一年。</p>
+            </div>
+        </div>
+
+        <div class="day-nav-footer">
+            <button type="button" class="nav-step-btn" onclick="switchTab(0)">← 行程總覽</button>
+            <button type="button" class="nav-step-btn next" onclick="switchTab(2)">DAY 2（01/01）→</button>
+        </div>
+    </section>
+
+    <!-- ==================== 分頁 2：DAY 2 ==================== -->
+    <section class="section-panel" id="panel-2" data-title="DAY 2｜01/01 明石大橋・姬路・神戶港">
+        <div class="day-header">
+            <div>
+                <div class="day-badge">DAY 02｜2027.01.01（FRI・元旦）</div>
+                <h2 class="day-title">明石海峽大橋・姬路城・神戶港</h2>
+                <div class="day-poem-quote">「元旦海風拂過跨海長虹，白鷺古城與港塔暮色串起山海詩篇。」</div>
+            </div>
+            <svg class="day-svg" width="46" height="46" viewBox="0 0 64 64" fill="none">
+                <path d="M12 48 H52 L48 40 H16 Z" stroke="#5A725E" stroke-width="2.2"/>
+                <path d="M18 40 V31 H46 V40" stroke="#5A725E" stroke-width="2.2"/>
+                <path d="M14 31 L32 23 L50 31" stroke="#5A725E" stroke-width="2.2" stroke-linejoin="round"/>
+                <path d="M23 27 V19 H41 V27" stroke="#5A725E" stroke-width="2.2"/>
+                <path d="M20 19 L32 11 L44 19" stroke="#C83E37" stroke-width="2.4" stroke-linejoin="round"/>
+            </svg>
+        </div>
+
+        <div class="timeline-card">
+            <ul class="timeline">
+                <li class="tl-item"><span class="tl-dot"><span class="dot-hollow"></span></span><div class="tl-body"><span class="tl-time">08:00</span><span class="tl-text">新大阪出發，搭乘 JR 神戶線前往舞子站</span></div></li>
+                <li class="tl-item"><span class="tl-dot"><span class="dot-solid"></span></span><div class="tl-body"><span class="tl-time highlight">09:00 – 10:30</span><span class="tl-text"><strong>舞子公園｜明石海峽大橋</strong>｜依元旦特別開放時段漫步海上步道</span></div></li>
+                <li class="tl-item"><span class="tl-dot"><span class="dot-hollow"></span></span><div class="tl-body"><span class="tl-time">10:30 – 12:30</span><span class="tl-text">搭乘 JR 前往姬路站、車站周邊享用元旦午餐</span></div></li>
+                <li class="tl-item"><span class="tl-dot"><span class="dot-solid"></span></span><div class="tl-body"><span class="tl-time highlight">12:30 – 14:30</span><span class="tl-text"><strong>姬路城｜國寶白鷺城</strong>｜登大天守閣俯瞰播磨平原（本日取消好古園）</span></div></li>
+                <li class="tl-item"><span class="tl-dot"><span class="dot-hollow"></span></span><div class="tl-body"><span class="tl-time">14:30 – 15:30</span><span class="tl-text">搭乘 JR 新快速前往神戶港灣區</span></div></li>
+                <li class="tl-item"><span class="tl-dot"><span class="dot-solid"></span></span><div class="tl-body"><span class="tl-time highlight">15:30 – 17:00</span><span class="tl-text"><strong>神戶港塔、美利堅公園</strong>｜港灣海風與經典地標夕陽合影</span></div></li>
+                <li class="tl-item"><span class="tl-dot"><span class="dot-solid"></span></span><div class="tl-body"><span class="tl-time highlight">17:00 – 19:00</span><span class="tl-text"><strong>Harborland、MOSAIC 廣場</strong>｜港灣璀璨夜景、逛街與晚餐</span></div></li>
+                <li class="tl-item"><span class="tl-dot"><span class="dot-hollow"></span></span><div class="tl-body"><span class="tl-time">19:00 起</span><span class="tl-text">搭乘 JR 返回新大阪站</span></div></li>
+            </ul>
+        </div>
+
+        <div class="photo-strip">
+            <figure class="photo-frame">
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Himeji_Castle_0804_1.jpg?width=640" alt="世界遺產姬路城" style="object-position: center 35%;" loading="lazy" onerror="this.onerror=null;this.src='https://placehold.co/640x480/F4EFE6/C83E37?text=%E5%9C%8B%E5%AF%B6%E5%A7%AC%E8%B7%AF%E5%9F%8E%E3%83%BB%E7%99%BD%E9%B7%BA%E5%9F%8E';">
+                <figcaption class="photo-caption">
+                    <strong>國寶姬路城・白鷺城</strong>
+                    <span>日本第一名城大天守閣</span>
+                </figcaption>
+            </figure>
+            <figure class="photo-frame">
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Kobe_Port_Tower_and_Harborland_at_night_20190202-3.jpg?width=640" alt="神戶港塔與港灣夜景" style="object-position: center 35%;" loading="lazy" onerror="this.onerror=null;this.src='https://placehold.co/640x480/F4EFE6/2B4C65?text=%E7%A5%9E%E6%88%B6%E6%B8%AF%E5%A1%94%E3%83%BB%E6%B8%AF%E7%81%A3%E5%A4%9C%E6%99%AF';">
+                <figcaption class="photo-caption">
+                    <strong>神戶港塔・Harborland 港灣</strong>
+                    <span>紅塔倒映海面的神戶經典夜色</span>
+                </figcaption>
+            </figure>
+        </div>
+
+        <div class="companion-memo-grid">
+            <div class="memo-card">
+                <div class="memo-label">姬路與神戶港必吃必買</div>
+                <div class="memo-content">
+                    <ul class="food-list">
+                        <li><strong>姬路午餐：</strong>炭烤穴子魚（星鰻）蓋飯、沾薑汁醬油的「姬路關東煮」。</li>
+                        <li><strong>神戶港晚餐：</strong>MOSAIC 廣場神戶牛排、洋食老店蛋包飯、臨海露台咖啡。</li>
+                        <li><strong>伴手禮推薦：</strong>Frantz 魔法壺布丁、神戶風月堂法蘭酥、伊勢屋「玉椿」和菓子。</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="memo-card">
+                <div class="memo-label">元旦交通與參觀小叮嚀</div>
+                <div class="memo-content">明石海峽大橋海上步道元旦早上 <strong>09:00 準時入場</strong>視野最佳；姬路城木梯陡峭需脫鞋，請穿保暖厚襪。下午從姬路搭 <strong>JR 新快速</strong>約 40 分鐘即達神戶站。</div>
+            </div>
+        </div>
+
+        <div class="story-box">
+            <div class="story-title">和風小故事｜白鷺展翅姬路城與鼓形神戶港塔</div>
+            <div class="story-text">
+                <p><strong>不戰之城「白鷺城」：</strong>姬路城外牆塗滿純白灰泥，連屋瓦接縫都以白漆泥封住，遠望宛如一隻展翅欲飛的白鷺，建城四百餘年來奇蹟似地避開戰火，保留最完整的木造大天守閣。</p>
+                <p><strong>世界首座管狀結構高塔：</strong>1963 年完工的神戶港塔，靈感源自日本傳統樂器「鼓」的優雅曲線。鮮紅塔身在傍晚點亮 LED 燈飾，與 Harborland 摩天輪交織成神戶最經典的港都夜色。</p>
+            </div>
+        </div>
+
+        <div class="day-nav-footer">
+            <button type="button" class="nav-step-btn" onclick="switchTab(1)">← DAY 1</button>
+            <button type="button" class="nav-step-btn next" onclick="switchTab(3)">DAY 3（01/02）→</button>
+        </div>
+    </section>
+
+    <!-- ==================== 分頁 3：DAY 3 ==================== -->
+    <section class="section-panel" id="panel-3" data-title="DAY 3｜01/02 海之京都一日遊">
+        <div class="day-header">
+            <div>
+                <div class="day-badge">DAY 03｜2027.01.02（SAT）｜Klook 玩轉京都北部一日遊</div>
+                <h2 class="day-title">海之京都・丹後海上列車・天橋立・伊根舟屋</h2>
+                <div class="day-poem-quote">「乘著海上鐵道駛向京都北境，在白雪沙洲與舟屋海鷗間遇見冬日仙境。」</div>
+            </div>
+            <svg class="day-svg" width="46" height="46" viewBox="0 0 64 64" fill="none">
+                <path d="M12 44 Q24 38 36 44 T54 42" stroke="#2B4C65" stroke-width="2.2" stroke-linecap="round"/>
+                <path d="M18 36 L26 24 L34 36 Z" stroke="#5A725E" stroke-width="2.2" stroke-linejoin="round"/>
+                <path d="M30 36 L40 20 L50 36 Z" stroke="#5A725E" stroke-width="2.2" stroke-linejoin="round"/>
+                <circle cx="46" cy="14" r="3" stroke="#C83E37" stroke-width="2"/>
+            </svg>
+        </div>
+
+        <div class="timeline-card">
+            <ul class="timeline">
+                <li class="tl-item"><span class="tl-dot"><span class="dot-hollow"></span></span><div class="tl-body"><span class="tl-time">07:10 – 09:10</span><span class="tl-text"><strong>日本橋集合出發</strong>（建議提早 10–15 分鐘抵達集合點報到）</span></div></li>
+                <li class="tl-item"><span class="tl-dot"><span class="dot-solid"></span></span><div class="tl-body"><span class="tl-time highlight">09:10 – 10:30</span><span class="tl-text"><strong>京都丹後鐵道</strong>｜夢幻海上列車體驗，沿途欣賞若狹灣海岸線風光</span></div></li>
+                <li class="tl-item"><span class="tl-dot"><span class="dot-solid"></span></span><div class="tl-body"><span class="tl-time highlight">10:30 – 13:00</span><span class="tl-text"><strong>天橋立</strong>｜日本三景之一，搭纜車登傘松公園「飛龍觀」（❄️ 期待冬季飄雪／積雪）</span></div></li>
+                <li class="tl-item"><span class="tl-dot"><span class="dot-solid"></span></span><div class="tl-body"><span class="tl-time highlight">13:40 – 15:50</span><span class="tl-text"><strong>伊根舟屋・伊根灣遊船</strong>｜海上近距離欣賞水上木造舟屋群與餵食海鷗群</span></div></li>
+                <li class="tl-item"><span class="tl-dot"><span class="dot-hollow"></span></span><div class="tl-body"><span class="tl-time">15:50 – 18:30</span><span class="tl-text">搭乘專車巴士返回大阪市區</span></div></li>
+            </ul>
+        </div>
+
+        <div class="photo-strip">
+            <figure class="photo-frame">
+                <img src="https://image.kkday.com/v2/image/get/c_fill%2Ch_400%2Cq_55%2Ct_webp%2Cw_500/s1.kkday.com/product_34844/20260914020653_4s58O/png" alt="日本三景天橋立" style="object-position: center 40%;" loading="lazy" onerror="this.onerror=null;this.src='https://placehold.co/640x480/F4EFE6/5A725E?text=%E6%97%A5%E6%9C%AC%E4%B8%89%E6%99%AF%E3%83%BB%E5%A4%A9%E6%A9%8B%E7%AB%8B';">
+                <figcaption class="photo-caption">
+                    <strong>日本三景・天橋立</strong>
+                    <span>橫跨宮津灣的松林白沙洲</span>
+                </figcaption>
+            </figure>
+            <figure class="photo-frame">
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Funaya_in_Ine_Town,_Yosa_District,_Kyoto_Prefecture_001.jpg?width=640" alt="伊根舟屋與伊根灣" style="object-position: center 45%;" loading="lazy" onerror="this.onerror=null;this.src='https://placehold.co/640x480/F4EFE6/2B4C65?text=%E4%BC%8A%E6%A0%B9%E8%88%9F%E5%B1%8B%E3%83%BB%E4%BC%8A%E6%A0%B9%E7%81%A3';">
+                <figcaption class="photo-caption">
+                    <strong>伊根舟屋・伊根灣遊船</strong>
+                    <span>浮在海面上的古老漁村聚落</span>
+                </figcaption>
+            </figure>
+        </div>
+
+        <div class="companion-memo-grid">
+            <div class="memo-card">
+                <div class="memo-label">海之京都必吃與必買清單</div>
+                <div class="memo-content">
+                    <ul class="food-list">
+                        <li><strong>天橋立必吃：</strong>智恩寺門前「智慧之餅」（現烤紅豆麻糬）、丹後海鮮丼、黑竹輪。</li>
+                        <li><strong>伊根舟屋體驗：</strong>INE CAFE 海景咖啡與布丁、向井酒造「伊根滿開」紅米清酒。</li>
+                        <li><strong>海鷗互動：</strong>伊根灣遊船可購買蝦味先餵食成群海鷗（拍照超壯觀，留意老鷹搶食）。</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="memo-card">
+                <div class="memo-label">❄️ 冬季追雪重點與集合資訊</div>
+                <div class="memo-content">
+                    京都北部 1 月初降雪機率高，<strong>期待天橋立與沿途出現浪漫飄雪或積雪</strong>，建議穿防滑保暖鞋與防風外套。
+                    <a class="klook-btn" href="https://s.klook.com/c/v1qoKYjoXx" target="_blank" rel="noopener">開啟 Klook 行程確認頁 ↗</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="story-box">
+            <div class="story-title">和風小故事｜彎腰倒看「飛龍在天」與浮海而居的伊根舟屋</div>
+            <div class="story-text">
+                <p><strong>天橋立的「股のぞき」奇觀：</strong>全長 3.6 公里的沙洲種滿約八千棵黑松，傳說是神明往來天界與人間的階梯。登上展望台後背對海灣、彎腰從雙腿之間倒看，天地顛倒，沙洲宛如一條騰雲駕霧飛向天際的巨龍。</p>
+                <p><strong>伊根舟屋群：</strong>沿著伊根灣海岸綿延約 230 棟傳統建築，一樓直接面向大海作為停放木船的車庫，二樓才是起居空間，被譽為「日本最美麗的村莊」之一。</p>
+            </div>
+        </div>
+
+        <div class="day-nav-footer">
+            <button type="button" class="nav-step-btn" onclick="switchTab(2)">← DAY 2</button>
+            <button type="button" class="nav-step-btn next" onclick="switchTab(4)">DAY 4（01/03）→</button>
+        </div>
+    </section>
+
+    <!-- ==================== 分頁 4：DAY 4 ==================== -->
+    <section class="section-panel" id="panel-4" data-title="DAY 4｜01/03 天王寺・新世界・道頓堀">
+        <div class="day-header">
+            <div>
+                <div class="day-badge">DAY 04｜2027.01.03（SUN）｜使用大阪周遊卡 1 日券</div>
+                <h2 class="day-title">天王寺・新世界・道頓堀水岸夜色</h2>
+                <div class="day-poem-quote">「昭和下町串炸香氣四溢，乘著晚風遊船飽覽道頓堀霓虹。」</div>
+            </div>
+            <svg class="day-svg" width="46" height="46" viewBox="0 0 64 64" fill="none">
+                <path d="M32 9 V15" stroke="#C83E37" stroke-width="2.4" stroke-linecap="round"/>
+                <path d="M26 22 L32 15 L38 22" stroke="#C83E37" stroke-width="2.2" stroke-linejoin="round"/>
+                <rect x="24" y="22" width="16" height="6" rx="1.5" stroke="#2B4C65" stroke-width="2.2"/>
+                <path d="M26 28 L22 45 H42 L38 28" stroke="#2B4C65" stroke-width="2.2"/>
+                <path d="M18 52 L22 45 M46 52 L42 45" stroke="#2B4C65" stroke-width="2.4" stroke-linecap="round"/>
+            </svg>
+        </div>
+
+        <div class="timeline-card">
+            <ul class="timeline">
+                <li class="tl-item"><span class="tl-dot"><span class="dot-hollow"></span></span><div class="tl-body"><span class="tl-time">09:00</span><span class="tl-text">新大阪出發前往天王寺（啟用大阪周遊卡 1 日券）</span></div></li>
+                <li class="tl-item"><span class="tl-dot"><span class="dot-solid"></span></span><div class="tl-body"><span class="tl-time highlight">09:30 – 11:30</span><span class="tl-text"><strong>天王寺動物園</strong>｜走訪百年歷史都市型動物園</span></div></li>
+                <li class="tl-item"><span class="tl-dot"><span class="dot-hollow"></span></span><div class="tl-body"><span class="tl-time">11:30 – 13:00</span><span class="tl-text">新世界午餐大啖元祖串炸、領取通天閣現場預約時段</span></div></li>
+                <li class="tl-item"><span class="tl-dot"><span class="dot-solid"></span></span><div class="tl-body"><span class="tl-time highlight">13:00 – 14:30</span><span class="tl-text"><strong>通天閣 &amp; Tower Slider</strong>｜登展望台並體驗大型旋轉溜滑梯</span></div></li>
+                <li class="tl-item"><span class="tl-dot"><span class="dot-hollow"></span></span><div class="tl-body"><span class="tl-time">14:30 – 16:30</span><span class="tl-text">新世界昭和懷舊街區散步吃小吃、前往道頓堀</span></div></li>
+                <li class="tl-item"><span class="tl-dot"><span class="dot-hollow"></span></span><div class="tl-body"><span class="tl-time">16:30 – 17:40</span><span class="tl-text">道頓堀逛街小憩，<strong>17:40 準時抵達遊船碼頭</strong>報到</span></div></li>
+                <li class="tl-item"><span class="tl-dot"><span class="dot-solid"></span></span><div class="tl-body"><span class="tl-time highlight">18:00 – 18:20</span><span class="tl-text"><strong>WONDER CRUISE 觀光遊船</strong>｜已預約 4 人（維持原定船班不更換）</span></div></li>
+                <li class="tl-item"><span class="tl-dot"><span class="dot-solid"></span></span><div class="tl-body"><span class="tl-time highlight">18:30 – 19:00</span><span class="tl-text"><strong>Donki Ebisu Tower 摩天輪</strong>｜搭乘世界首座橢圓形摩天輪俯瞰夜色</span></div></li>
+                <li class="tl-item"><span class="tl-dot"><span class="dot-hollow"></span></span><div class="tl-body"><span class="tl-time">19:00 起</span><span class="tl-text">道頓堀晚餐、藥妝與伴手禮最後補貨、返回新大阪</span></div></li>
+            </ul>
+        </div>
+
+        <div class="photo-strip">
+            <figure class="photo-frame">
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Tsutenkaku.jpg?width=640" alt="新世界通天閣" loading="lazy" onerror="this.onerror=null;this.src='https://placehold.co/640x480/F4EFE6/C83E37?text=%E6%96%B0%E4%B8%96%E7%95%8C%E3%83%BB%E9%80%9A%E5%A4%A9%E9%96%A3';">
+                <figcaption class="photo-caption">
+                    <strong>新世界・通天閣</strong>
+                    <span>昭和懷舊下町與大型溜滑梯</span>
+                </figcaption>
+            </figure>
+            <figure class="photo-frame">
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Osaka_(53853431172).jpg?width=640" alt="道頓堀運河夜景" loading="lazy" onerror="this.onerror=null;this.src='https://placehold.co/640x480/F4EFE6/2B4C65?text=%E9%81%93%E9%A0%93%E5%A0%80%E9%81%8B%E6%B2%B3%E5%A4%9C%E6%99%AF';">
+                <figcaption class="photo-caption">
+                    <strong>道頓堀運河・遊船夜色</strong>
+                    <span>18:00 WONDER CRUISE 水上巡禮</span>
+                </figcaption>
+            </figure>
+        </div>
+
+        <div class="companion-memo-grid">
+            <div class="memo-card">
+                <div class="memo-label">特色必吃與必買清單</div>
+                <div class="memo-content">
+                    <ul class="food-list">
+                        <li><strong>新世界必吃：</strong>元祖串炸達摩（遵守「醬汁禁止二次沾取」鐵則）、八重勝串炸、土手燒牛筋。</li>
+                        <li><strong>道頓堀必吃：</strong>美津の大阪燒、赤鬼或 Kukuru 章魚燒、金龍／一蘭拉麵、蟹道樂炭烤蟹腳。</li>
+                        <li><strong>大阪必買：</strong>Bâton d'or 貴婦版 Pocky、呼吸巧克力、比利肯福神周邊小物。</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="memo-card">
+                <div class="memo-label">周遊卡與遊船提醒</div>
+                <div class="memo-content">今天把<strong>大阪周遊卡</strong>發揮到極致（動物園＋通天閣＋溜滑梯＋摩天輪全免費）；<strong>17:40 前務必抵達碼頭</strong>換取 18:00 船票。</div>
+            </div>
+        </div>
+
+        <div class="story-box">
+            <div class="story-title">和風小故事｜浪花精神「通天閣」與幸運之神比利肯</div>
+            <div class="story-text">
+                <p><strong>通天閣的意涵：</strong>意為「直通天空的高聳建築」，初代建於 1912 年，模仿巴黎艾菲爾鐵塔與凱旋門設計。如今的第二代通天閣是大阪庶民文化（下町）的靈魂地標，塔頂霓虹燈顏色還會預報隔日天氣。</p>
+                <p><strong>愛笑的比利肯（Billiken）：</strong>坐在展望台上的尖頭微笑神像，據說只要輕輕撫摸祂的腳底板，就能帶來好運與良緣，是大阪人最親切的守護福神。</p>
+            </div>
+        </div>
+
+        <div class="day-nav-footer">
+            <button type="button" class="nav-step-btn" onclick="switchTab(3)">← DAY 3</button>
+            <button type="button" class="nav-step-btn next" onclick="switchTab(5)">DAY 5（01/04）→</button>
+        </div>
+    </section>
+
+    <!-- ==================== 分頁 5：DAY 5 ==================== -->
+    <section class="section-panel" id="panel-5" data-title="DAY 5｜01/04 滿載回憶・悠閒返台">
+        <div class="day-header">
+            <div>
+                <div class="day-badge">DAY 05｜2027.01.04（MON）</div>
+                <h2 class="day-title">滿載回憶・悠閒返台</h2>
+                <div class="day-poem-quote">「把五日的關西冬陽與笑語裝進行李箱，迎風啟程平安歸來。」</div>
+            </div>
+            <svg class="day-svg" width="46" height="46" viewBox="0 0 64 64" fill="none">
+                <path d="M12 46 Q32 39 52 46" stroke="#5A725E" stroke-width="2.2" stroke-linecap="round"/>
+                <path d="M18 32 L46 21 L40 29 L48 32 L36 33 L29 40 L29 33 L18 32 Z" stroke="#C83E37" stroke-width="2.2" stroke-linejoin="round"/>
+            </svg>
+        </div>
+
+        <div class="timeline-card">
+            <ul class="timeline">
+                <li class="tl-item"><span class="tl-dot"><span class="dot-hollow"></span></span><div class="tl-body"><span class="tl-time">09:30</span><span class="tl-text">起床、檢查隨身物品、整理行李並辦理飯店退房</span></div></li>
+                <li class="tl-item"><span class="tl-dot"><span class="dot-solid"></span></span><div class="tl-body"><span class="tl-time highlight">10:00 左右</span><span class="tl-text"><strong>HARUKA 關空特急</strong>｜自新大阪站出發前往關西國際機場</span></div></li>
+                <li class="tl-item"><span class="tl-dot"><span class="dot-hollow"></span></span><div class="tl-body"><span class="tl-time">11:00 – 12:30</span><span class="tl-text">關西機場航廈午餐、免稅店與日本伴手禮最後採買</span></div></li>
+                <li class="tl-item"><span class="tl-dot"><span class="dot-hollow"></span></span><div class="tl-body"><span class="tl-time">12:30</span><span class="tl-text">捷星航空櫃檯辦理登機報到、行李托運與安檢出境</span></div></li>
+                <li class="tl-item"><span class="tl-dot"><span class="dot-solid"></span></span><div class="tl-body"><span class="tl-time highlight">14:50</span><span class="tl-text"><strong>搭乘捷星航空 GK55 起飛返台</strong>｜結束美好的 5 天 4 夜關西之旅</span></div></li>
+            </ul>
+        </div>
+
+        <div class="companion-memo-grid">
+            <div class="memo-card">
+                <div class="memo-label">機場最後必吃與必買清單</div>
+                <div class="memo-content">
+                    <ul class="food-list">
+                        <li><strong>機場必吃：</strong>551 HORAI 蓬萊肉包、神座拉麵、町家小路大阪名物美食街。</li>
+                        <li><strong>免稅必買：</strong>呼吸巧克力（提拉米蘇／抹茶）、ROYCE 生巧克力、白色戀人、Sugar Butter Tree 砂糖奶油樹。</li>
+                        <li><strong>零錢清空：</strong>別忘了在機場扭蛋機或超商把日幣硬幣花光！</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="memo-card">
+                <div class="memo-label">行李托運與登機提醒</div>
+                <div class="memo-content">
+                    <ul class="food-list">
+                        <li><strong>液體規定：</strong>超過 100ml 之液體（化妝水、布丁果凍、清酒）務必放入托運行李。</li>
+                        <li><strong>電池安全：</strong>行動電源、備用鋰電池與打火機禁止托運，必須隨身攜帶上機。</li>
+                        <li><strong>退稅確認：</strong>免稅商品請保留完整密封袋與收據備查。</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="story-box">
+            <div class="story-title">和風小故事｜海上人工島「關西國際機場」與 HARUKA 特急</div>
+            <div class="story-text">
+                <p><strong>浮在大阪灣的建築奇蹟：</strong>關西國際機場由義大利建築大師倫佐・皮亞諾（Renzo Piano）操刀設計，流線型如機翼般的航廈屋頂長達 1.7 公里，是世界第一座完全建於人工島上的海上機場，實現 24 小時起降不擾民。</p>
+                <p><strong>結語・旅途餘韻：</strong>五天的關西歲末年初之旅，從古寺除夜鐘聲、元旦白鷺古城與神戶港火，到海之京都丹後列車與伊根舟屋，願這趟冬季漫步為我們的新年揭開溫暖美好的序幕。</p>
+            </div>
+        </div>
+
+        <div class="day-nav-footer">
+            <button type="button" class="nav-step-btn" onclick="switchTab(4)">← DAY 4</button>
+            <button type="button" class="nav-step-btn next" onclick="switchTab(6)">行前提醒與清單 →</button>
+        </div>
+    </section>
+
+    <!-- ==================== 分頁 6：小提醒與跨年特別指南 ==================== -->
+    <section class="section-panel" id="panel-6" data-title="旅途小提醒與跨年特別指南">
+        <div class="day-header">
+            <div>
+                <div class="day-badge">TRAVEL TIPS &amp; NEW YEAR GUIDE</div>
+                <h2 class="day-title">旅途小提醒與跨年特別指南</h2>
+                <div class="day-poem-quote">「備妥暖意與從容的心，細細品味日本正月獨有的靜謐與祝福。」</div>
+            </div>
+            <div class="hanko-stamp">旅途<br>平安</div>
+        </div>
+
+        <div class="tips-grid">
+            <div class="tip-card">
+                <h3>1. 12/31 跨年夜特別注意事項</h3>
+                <ul>
+                    <li><strong>住吉大社與四天王寺時間掌控：</strong>21:00–22:00 逛住吉大社屋台小吃，務必於 <strong>22:00 準時出發</strong>前往四天王寺。</li>
+                    <li><strong>除夜之鐘整理券：</strong>四天王寺 <strong>23:00 準時發放限量 108 名敲鐘整理券</strong>，23:30 開始敲鐘。若未排到敲鐘名額，在境內聆聽鐘聲與感受日本跨年氛圍也非常有儀式感。</li>
+                    <li><strong>終夜電車運行：</strong>除夕夜大阪地鐵與部分私鐵有通宵或延長班次，但熱門神社周邊人潮極多，請留意末班車與同行夥伴動向。</li>
+                </ul>
+            </div>
+
+            <div class="tip-card indigo">
+                <h3>2. 日本新年（正月 1/1–1/3）營業提醒</h3>
+                <ul>
+                    <li><strong>百貨與餐廳公休：</strong>1/1 元旦多數百貨公司與個人小店休館，1/2 起百貨陸續開賣「福袋」，人潮較多。</li>
+                    <li><strong>初詣參拜禮儀：</strong>參拜神社遵循「二禮、二拍手、一禮」。投香油錢時常準備 <strong>5 日圓硬幣</strong>（日文「五円」與「御緣」同音，象徵結好緣）。</li>
+                    <li><strong>現金準備：</strong>神社屋台小吃、御守與部分老店僅收現金，建議隨身準備足夠的 1,000 日圓紙鈔與硬幣。</li>
+                </ul>
+            </div>
+
+            <div class="tip-card matcha">
+                <h3>3. 冬季穿搭與京都北部追雪保暖</h3>
+                <ul>
+                    <li><strong>洋蔥式穿法：</strong>關西跨年氣溫約 <strong>2°C～10°C</strong>，但電車與巴士暖氣極強，建議「發熱衣＋毛衣／大學 T＋防風大衣」，方便室內穿脫。</li>
+                    <li><strong>海邊與追雪防寒：</strong>Day 1 跨年排隊、Day 2 明石大橋與神戶港、Day 3 <strong>天橋立與伊根灣海上遊船</strong>海風刺骨且可能降雪，務必備妥<strong>防滑鞋、圍巾、毛帽、手套與暖暖包</strong>。</li>
+                    <li><strong>姬路城脫鞋提醒：</strong>大天守閣木梯較陡且需脫鞋入內，請穿好穿脫且保暖的厚襪。</li>
+                </ul>
+            </div>
+
+            <div class="tip-card">
+                <h3>4. 票券與一日遊預約核對備忘</h3>
+                <ul>
+                    <li><strong>HARUKA 電子票：</strong>去程（12/31）與回程（01/04）請先確認 QR Code 兌換方式或綁定 ICOCA。</li>
+                    <li><strong>Klook 京都北部一日遊（1/2）：</strong>07:10 日本橋集合，建議<strong>提早 10–15 分鐘抵達</strong>並備妥手機憑證。</li>
+                    <li><strong>大阪周遊卡 &amp; 遊船（1/3）：</strong>周遊卡「當日有效」；WONDER CRUISE 18:00 船班請於 <strong>17:40 前</strong>抵達道頓堀碼頭報到。</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="checklist-box">
+            <div class="checklist-header">
+                <div class="checklist-title">出發前最後檢查清單</div>
+                <button type="button" class="reset-btn" onclick="resetChecklist()">清除重設</button>
+            </div>
+            <div class="checklist-progress" id="checklistProgress">已完成 0 / 12 項（自動儲存於本機手機）</div>
+            <div class="checklist-grid" id="checklistContainer">
+                <label class="check-item"><input type="checkbox" data-key="chk-0"><span>護照（效期 6 個月以上）</span></label>
+                <label class="check-item"><input type="checkbox" data-key="chk-1"><span>Visit Japan Web 填寫截圖</span></label>
+                <label class="check-item"><input type="checkbox" data-key="chk-2"><span>捷星航空電子機票（GK50/55）</span></label>
+                <label class="check-item"><input type="checkbox" data-key="chk-3"><span>HARUKA 關空特急來回憑證</span></label>
+                <label class="check-item"><input type="checkbox" data-key="chk-4"><span>Klook 京都北部一日遊憑證</span></label>
+                <label class="check-item"><input type="checkbox" data-key="chk-5"><span>大阪周遊卡 &amp; 遊船預約信</span></label>
+                <label class="check-item"><input type="checkbox" data-key="chk-6"><span>行動電源（務必隨身攜帶）</span></label>
+                <label class="check-item"><input type="checkbox" data-key="chk-7"><span>日幣現金（多備千元鈔與硬幣）</span></label>
+                <label class="check-item"><input type="checkbox" data-key="chk-8"><span>海外回饋信用卡與 eSIM/漫遊</span></label>
+                <label class="check-item"><input type="checkbox" data-key="chk-9"><span>暖暖包、防風手套與保暖厚襪</span></label>
+                <label class="check-item"><input type="checkbox" data-key="chk-10"><span>個人常備藥品與保濕護唇膏</span></label>
+                <label class="check-item"><input type="checkbox" data-key="chk-11"><span>摺疊購物袋（裝伴手禮超實用）</span></label>
+            </div>
+        </div>
+
+        <div class="day-nav-footer">
+            <button type="button" class="nav-step-btn" onclick="switchTab(5)">← DAY 5</button>
+            <button type="button" class="nav-step-btn next" onclick="switchTab(0)">回到行程總覽</button>
+        </div>
+    </section>
+
+    <!-- 底部拇指友善導覽列 -->
+    <nav class="bottom-tab-bar" aria-label="行程日期快速切換">
+        <button type="button" class="tab-btn active" data-tab="0" onclick="switchTab(0)">
+            <span class="tab-main">總覽</span>
+            <span class="tab-sub">5日</span>
+        </button>
+        <button type="button" class="tab-btn" data-tab="1" onclick="switchTab(1)">
+            <span class="tab-main">D1</span>
+            <span class="tab-sub">12/31</span>
+        </button>
+        <button type="button" class="tab-btn" data-tab="2" onclick="switchTab(2)">
+            <span class="tab-main">D2</span>
+            <span class="tab-sub">01/01</span>
+        </button>
+        <button type="button" class="tab-btn" data-tab="3" onclick="switchTab(3)">
+            <span class="tab-main">D3</span>
+            <span class="tab-sub">01/02</span>
+        </button>
+        <button type="button" class="tab-btn" data-tab="4" onclick="switchTab(4)">
+            <span class="tab-main">D4</span>
+            <span class="tab-sub">01/03</span>
+        </button>
+        <button type="button" class="tab-btn" data-tab="5" onclick="switchTab(5)">
+            <span class="tab-main">D5</span>
+            <span class="tab-sub">01/04</span>
+        </button>
+        <button type="button" class="tab-btn" data-tab="6" onclick="switchTab(6)">
+            <span class="tab-main">提醒</span>
+            <span class="tab-sub">清單</span>
+        </button>
+    </nav>
+</div>
+
+<script>
+    const STORAGE_KEY = 'kansai_2026_checklist_v1';
+    let currentTab = 0;
+    let isExpandAll = false;
+
+    // 切換分頁
+    function switchTab(index) {
+        currentTab = index;
+        const shell = document.getElementById('appShell');
+        const panels = document.querySelectorAll('.section-panel');
+        const tabs = document.querySelectorAll('.tab-btn');
+        const headerTitle = document.getElementById('headerSectionTitle');
+
+        tabs.forEach((btn, idx) => {
+            btn.classList.toggle('active', idx === index);
+        });
+
+        if (isExpandAll) {
+            const targetPanel = document.getElementById('panel-' + index);
+            if (targetPanel) {
+                const headerOffset = 56;
+                const y = targetPanel.getBoundingClientRect().top + window.scrollY - headerOffset;
+                window.scrollTo({ top: y, behavior: 'smooth' });
+            }
+            return;
+        }
+
+        panels.forEach((panel, idx) => {
+            panel.classList.toggle('active', idx === index);
+        });
+
+        if (panels[index] && headerTitle) {
+            headerTitle.textContent = panels[index].getAttribute('data-title');
+        }
+
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // 切換「單頁分頁」與「全部展開閱讀」模式
+    function toggleExpandAll() {
+        isExpandAll = !isExpandAll;
+        const shell = document.getElementById('appShell');
+        const btn = document.getElementById('expandToggleBtn');
+        const headerTitle = document.getElementById('headerSectionTitle');
+
+        shell.classList.toggle('expand-all', isExpandAll);
+        btn.classList.toggle('active', isExpandAll);
+        btn.textContent = isExpandAll ? '分頁檢視' : '全部展開';
+
+        if (isExpandAll) {
+            headerTitle.textContent = '關西歲末年初漫步｜完整手冊';
+        } else {
+            switchTab(currentTab);
+        }
+    }
+
+    // 檢查清單 localStorage 自動記憶
+    function initChecklist() {
+        let saved = {};
+        try {
+            saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+        } catch (e) {
+            saved = {};
+        }
+
+        const checkboxes = document.querySelectorAll('#checklistContainer input[type="checkbox"]');
+        checkboxes.forEach((cb) => {
+            const key = cb.getAttribute('data-key');
+            if (saved[key]) {
+                cb.checked = true;
+                cb.closest('.check-item').classList.add('checked');
+            }
+            cb.addEventListener('change', () => {
+                cb.closest('.check-item').classList.toggle('checked', cb.checked);
+                saveChecklist();
+            });
+        });
+
+        updateChecklistProgress();
+    }
+
+    function saveChecklist() {
+        const state = {};
+        const checkboxes = document.querySelectorAll('#checklistContainer input[type="checkbox"]');
+        checkboxes.forEach((cb) => {
+            state[cb.getAttribute('data-key')] = cb.checked;
+        });
+        try {
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        } catch (e) {}
+        updateChecklistProgress();
+    }
+
+    function updateChecklistProgress() {
+        const checkboxes = document.querySelectorAll('#checklistContainer input[type="checkbox"]');
+        const checkedCount = Array.from(checkboxes).filter(cb => cb.checked).length;
+        const progressEl = document.getElementById('checklistProgress');
+        if (progressEl) {
+            progressEl.textContent = `已完成 ${checkedCount} / ${checkboxes.length} 項（自動儲存於本機手機）`;
+        }
+    }
+
+    function resetChecklist() {
+        const checkboxes = document.querySelectorAll('#checklistContainer input[type="checkbox"]');
+        checkboxes.forEach((cb) => {
+            cb.checked = false;
+            cb.closest('.check-item').classList.remove('checked');
+        });
+        try {
+            localStorage.removeItem(STORAGE_KEY);
+        } catch (e) {}
+        updateChecklistProgress();
+    }
+
+    window.addEventListener('DOMContentLoaded', initChecklist);
+</script>
+</body>
+</html>
