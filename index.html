@@ -25,6 +25,7 @@
             --border-soft: #E0D8CA;
             --safe-top: env(safe-area-inset-top, 0px);
             --safe-bottom: env(safe-area-inset-bottom, 0px);
+            --nav-h: 64px;
         }
 
         * {
@@ -45,9 +46,10 @@
             color: var(--ink-dark);
             line-height: 1.7;
             font-size: 15px;
+            min-height: 100dvh;
             overflow-x: hidden;
             padding-top: var(--safe-top);
-            padding-bottom: calc(82px + var(--safe-bottom));
+            padding-bottom: calc(var(--nav-h, 64px) + env(safe-area-inset-bottom, 0px));
         }
 
         h1, h2, h3, .serif {
@@ -2272,7 +2274,33 @@
     window.addEventListener('DOMContentLoaded', () => {
         initChecklist();
         detectTodayTab();
+        syncBottomNavPadding();
+        bindBottomNavObserver();
     });
+
+    // 同步量測底部導覽列實際高度，避免 Safari 網址列在上方或下方時留白過多或遮擋
+    function syncBottomNavPadding() {
+        const nav = document.querySelector('.bottom-tab-bar');
+        if (!nav) return;
+        const height = Math.ceil(nav.getBoundingClientRect().height);
+        if (height > 0) {
+            document.documentElement.style.setProperty('--nav-h', `${height}px`);
+        }
+    }
+
+    function bindBottomNavObserver() {
+        const nav = document.querySelector('.bottom-tab-bar');
+        if (nav && typeof ResizeObserver !== 'undefined') {
+            const observer = new ResizeObserver(() => {
+                syncBottomNavPadding();
+            });
+            observer.observe(nav);
+        }
+        window.addEventListener('resize', syncBottomNavPadding, { passive: true });
+        window.addEventListener('orientationchange', () => {
+            setTimeout(syncBottomNavPadding, 120);
+        }, { passive: true });
+    }
 </script>
 </body>
 </html>
