@@ -1,0 +1,1 @@
+# kansai-2026-guide
